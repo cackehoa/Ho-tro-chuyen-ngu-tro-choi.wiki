@@ -5,7 +5,7 @@ Lớp `class GuiMain(tk.Tk):` kết nối các đối tượng trong chương tr
 # View (hiển thị):
 Dùng tkinter trong python để hiển thị
 
-Thư viện `View` trong thư `SupTransEnToVI\View` xử lý các vấn đề về hiển thị
+Thư viện `View` trong thư mục `SupTransEnToVI\View` xử lý các vấn đề về hiển thị
 - `class MenuBar`: Xử lý hiển thị menubar
 - `class SearchFrame`: Xử lý hiển thị phần tìm kiếm
 - `class TreeViewFrame`: Xử lý hiển thị danh sách kết quả tìm kiếm (treeview)
